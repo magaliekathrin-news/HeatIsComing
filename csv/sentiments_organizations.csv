@@ -2,8 +2,8 @@
 IMD,IMD,ORG,0.10594531386103147,0.6151004020024524,en,43.89999999999998
 AP,AP,ORG,0.1719256102996041,0.7451948632632731,en,28.40000000000002
 AC,AC,ORG,-0.035207136298045366,0.6197913601549963,en,27.50000000000001
-Big Tech,Big Tech,ORG,0.09220900368288425,0.42739215075968773,en,26.800000000000015
 The Independent,The Independent,ORG,0.09220900368288425,0.42739215075968773,en,26.800000000000015
+Big Tech,Big Tech,ORG,0.09220900368288425,0.42739215075968773,en,26.800000000000015
 Trump,Trump,ORG,0.0918566332256808,0.5530228149275763,en,25.20000000000002
 the IAB Transparency &amp,the IAB Transparency &amp,ORG,-0.14285714285714285,0.48015873015873006,en,18.900000000000002
 El Niño,El Niño,ORG,0.30151936026936016,1.002205387205387,en,16.500000000000004
@@ -41,10 +41,10 @@ FIFA,FIFA,ORG,0.38928571428571435,0.8088435374149661,en,4.8999999999999995
 NFL,NFL,ORG,-0.2890625,0.3289930555555556,en,4.8
 Climate Central,Climate Central,ORG,-0.04899538866930172,0.286231884057971,en,4.6
 Environment Canada,Environment Canada,ORG,-0.039204545454545464,0.6136363636363638,en,4.3999999999999995
+Nat,Nat,ORG,-0.07244318181818184,0.15340909090909094,en,4.3999999999999995
 "Getty Images
 ","Getty Images
 ",ORG,0.08295529701779703,0.6202741702741704,en,4.3999999999999995
-Nat,Nat,ORG,-0.07244318181818184,0.15340909090909094,en,4.3999999999999995
 NYC,NYC,ORG,0.32585825027685494,0.5177187153931341,en,4.3
 &amp,&amp,ORG,-0.06395348837209303,0.5697674418604654,en,4.299999999999999
 the Bureau of Meteorology,the Bureau of Meteorology,ORG,0.03571428571428572,0.20238095238095238,en,4.2
@@ -98,17 +98,17 @@ Lionsgate,Lionsgate,ORG,0.05448717948717948,0.10897435897435896,en,2.6
 Bank Holiday,Bank Holiday,ORG,0.0,0.0,en,2.6
 KUALA LUMPUR,KUALA LUMPUR,ORG,0.20192307692307687,0.21153846153846154,en,2.6
 ICEPLATE,ICEPLATE,ORG,0.0,0.0,en,2.6
-Digital Journal,Digital Journal,ORG,0.14423076923076922,0.1282051282051282,en,2.6
+Nottingham Forest,Nottingham Forest,ORG,0.25320512820512814,0.3557692307692307,en,2.6
 The Epoch Times,The Epoch Times,ORG,0.2367216117216117,0.36996336996337,en,2.6
 Associated Press,Associated Press,ORG,-0.12820512820512822,0.3589743589743589,en,2.6
+Digital Journal,Digital Journal,ORG,0.14423076923076922,0.1282051282051282,en,2.6
 Daily Mail,Daily Mail,ORG,0.0,0.0,en,2.6
 Monza,Monza,ORG,0.004487179487179487,0.19743589743589743,en,2.6
 Health Dept,Health Dept,ORG,0.5769230769230769,0.3846153846153846,en,2.6
 Nerd Food,Nerd Food,ORG,0.17690122377622378,0.3554778554778555,en,2.6
-Nottingham Forest,Nottingham Forest,ORG,0.25320512820512814,0.3557692307692307,en,2.6
 CBS News,CBS News,ORG,0.03846153846153846,0.5576923076923078,en,2.5999999999999996
-SkS Weekly Climate Change & Global Warming,SkS Weekly Climate Change & Global Warming,ORG,0.0,0.0,en,2.5000000000000004
 BaerbelW,BaerbelW,ORG,0.22666666666666663,0.5444444444444443,en,2.5000000000000004
+SkS Weekly Climate Change & Global Warming,SkS Weekly Climate Change & Global Warming,ORG,0.0,0.0,en,2.5000000000000004
 MAGA,MAGA,ORG,0.12357142857142855,0.4935714285714286,en,2.5
 NBC,NBC,ORG,0.12303030303030302,0.7263636363636363,en,2.5
 The Nation,The Nation,ORG,0.6,0.6666666666666666,en,2.5
@@ -167,11 +167,11 @@ DWD,DWD,ORG,0.0,0.0,en,1.8
 Mother Jones Daily,Mother Jones Daily,ORG,0.22222222222222224,0.22222222222222224,en,1.8
 Wendy's,Wendy's,ORG,0.1388888888888889,0.23611111111111113,en,1.8
 Digital Realty,Digital Realty,ORG,-0.006613756613756617,0.02777777777777778,en,1.8
+UNESCO World Heritage,UNESCO World Heritage,ORG,0.0,0.0,en,1.8
 Azores,Azores,ORG,0.17777777777777778,0.29999999999999993,en,1.8
-Irish Oscar,Irish Oscar,ORG,0.4907407407407407,0.20679012345679013,en,1.8
 Lucie Franc de Ferriere,Lucie Franc de Ferriere,ORG,0.21043771043771042,0.18518518518518517,en,1.8
 Sierra Nevada,Sierra Nevada,ORG,0.19444444444444442,0.0462962962962963,en,1.8
-UNESCO World Heritage,UNESCO World Heritage,ORG,0.0,0.0,en,1.8
+Irish Oscar,Irish Oscar,ORG,0.4907407407407407,0.20679012345679013,en,1.8
 the National Interagency Coordination Center,the National Interagency Coordination Center,ORG,0.09722222222222224,0.20370370370370372,en,1.8
 Muellner,Muellner,ORG,0.17063492063492067,0.20502645502645503,en,1.8
 Chan School of Public Health,Chan School of Public Health,ORG,0.03787878787878787,0.1447811447811448,en,1.8
@@ -215,17 +215,17 @@ TCs,TCs,ORG,-0.13333333333333333,0.3111111111111111,en,1.8
 LG,LG,ORG,0.18694885361552027,0.19135802469135801,en,1.8
 Woodwell Climate Research Center,Woodwell Climate Research Center,ORG,-0.11111111111111112,0.05555555555555556,en,1.8
 the Intergovernmental Panel on Clim,the Intergovernmental Panel on Clim,ORG,-0.046296296296296294,0.07936507936507936,en,1.8
+The Climate Justice Alliance,The Climate Justice Alliance,ORG,0.13117283950617284,0.08641975308641975,en,1.8
 Health Canada,Health Canada,ORG,0.3125,0.3125,en,1.8
-SCOTUS,SCOTUS,ORG,0.2638888888888889,0.24691358024691357,en,1.8
 HVACR,HVACR,ORG,0.0,0.0,en,1.8
+SCOTUS,SCOTUS,ORG,0.2638888888888889,0.24691358024691357,en,1.8
 Mediagazer,Mediagazer,ORG,0.0,0.0,en,1.8
 FDA,FDA,ORG,0.0,0.0,en,1.8
 amber heat health,amber heat health,ORG,0.2777777777777778,0.1388888888888889,en,1.8
 "the International Air-Conditioning, Heating, Refrigerating Exposition","the International Air-Conditioning, Heating, Refrigerating Exposition",ORG,0.0,0.0,en,1.8
-The Climate Justice Alliance,The Climate Justice Alliance,ORG,0.13117283950617284,0.08641975308641975,en,1.8
-Congress,Congress,ORG,0.2638888888888889,0.24691358024691357,en,1.8
 Dehradun,Dehradun,ORG,0.08670033670033672,0.255050505050505,en,1.8
 eBay,eBay,ORG,0.5,0.2777777777777778,en,1.8
+Congress,Congress,ORG,0.2638888888888889,0.24691358024691357,en,1.8
 Victorian,Victorian,ORG,0.0,0.0,en,1.8
 the Milano Cortina,the Milano Cortina,ORG,-0.2407407407407407,0.41666666666666663,en,1.8
 the Sephora Savings Event,the Sephora Savings Event,ORG,0.0,0.0,en,1.8
@@ -238,7 +238,7 @@ Clim,Clim,ORG,0.0,0.0,en,1.8
 The European Commission,The European Commission,ORG,0.13541666666666666,0.2986111111111111,en,1.8
 The Environment Agency,The Environment Agency,ORG,0.013888888888888885,0.0,en,1.8
 the European Union’s,the European Union’s,ORG,0.11574074074074073,0.06172839506172839,en,1.8
-Agnes Scott College,Agnes Scott College,ORG,-0.06944444444444445,0.0,en,1.8
+Nature Health,Nature Health,ORG,0.3712121212121212,0.2777777777777778,en,1.8
 WA,WA,ORG,0.14467592592592593,0.0,en,1.8
 The Lagos State Government,The Lagos State Government,ORG,0.39562289562289565,0.17676767676767677,en,1.8
 the University of Oxford,the University of Oxford,ORG,-0.022446689113355782,0.11111111111111112,en,1.8
@@ -250,48 +250,48 @@ KELO,KELO,ORG,0.3296296296296296,0.3537037037037037,en,1.8
 Yahoo,Yahoo,ORG,0.08888888888888889,0.29999999999999993,en,1.8
 Lagos State,Lagos State,ORG,-0.023148148148148147,0.18518518518518517,en,1.8
 WEHT,WEHT,ORG,-0.044444444444444446,0.17407407407407405,en,1.8
-Grill,Grill,ORG,0.05555555555555556,0.1527777777777778,en,1.8
-Town-Gown Partnership Focused on Climate Resilience,Town-Gown Partnership Focused on Climate Resilience,ORG,-0.06944444444444445,0.5555555555555556,en,1.8
-Nature Health,Nature Health,ORG,0.3712121212121212,0.2777777777777778,en,1.8
-Crypto Briefing,Crypto Briefing,ORG,0.1736111111111111,0.37037037037037035,en,1.8
-GardenRant,GardenRant,ORG,0.06666666666666667,0.4666666666666667,en,1.8
-Imperial College London,Imperial College London,ORG,0.0,0.0,en,1.8
 Tsatraphyllias,Tsatraphyllias,ORG,0.21258503401360546,0.22430083144368862,en,1.8
+Crypto Briefing,Crypto Briefing,ORG,0.1736111111111111,0.37037037037037035,en,1.8
+Town-Gown Partnership Focused on Climate Resilience,Town-Gown Partnership Focused on Climate Resilience,ORG,-0.06944444444444445,0.5555555555555556,en,1.8
+Grill,Grill,ORG,0.05555555555555556,0.1527777777777778,en,1.8
+Agnes Scott College,Agnes Scott College,ORG,-0.06944444444444445,0.0,en,1.8
+Google Home,Google Home,ORG,0.09343434343434344,0.16666666666666666,en,1.8
 Allianz Trade,Allianz Trade,ORG,0.027777777777777783,0.2685185185185185,en,1.8
 Labour,Labour,ORG,0.02777777777777777,0.36111111111111105,en,1.8
 MCD,MCD,ORG,0.13510101010101008,0.3068181818181818,en,1.8
-Google Home,Google Home,ORG,0.09343434343434344,0.16666666666666666,en,1.8
+Imperial College London,Imperial College London,ORG,0.0,0.0,en,1.8
+GardenRant,GardenRant,ORG,0.06666666666666667,0.4666666666666667,en,1.8
 Mattel,Mattel,ORG,0.5537317620650954,1.1224213029768586,en,1.7999999999999998
 LifeStraw,LifeStraw,ORG,0.714285714285714,1.3109243697478987,en,1.7000000000000006
-Hopeless Records,Hopeless Records,ORG,0.0,0.0,en,1.7
-the Malaysian Meteorological Department,the Malaysian Meteorological Department,ORG,0.10294117647058823,0.27941176470588236,en,1.7
-SMU,SMU,ORG,0.27941176470588236,0.40441176470588236,en,1.7
-Amazon Services,Amazon Services,ORG,0.0,0.0,en,1.7
-Wall Infrared Space Heater,Wall Infrared Space Heater,ORG,-0.05882352941176471,0.11764705882352942,en,1.7
-Crisis Is Energy Poverty,Crisis Is Energy Poverty,ORG,0.14705882352941177,0.19607843137254902,en,1.7
 Heat Wave,Heat Wave,ORG,0.0,0.0,en,1.7
+Crisis Is Energy Poverty,Crisis Is Energy Poverty,ORG,0.14705882352941177,0.19607843137254902,en,1.7
+Wall Infrared Space Heater,Wall Infrared Space Heater,ORG,-0.05882352941176471,0.11764705882352942,en,1.7
 Lancet Countdown,Lancet Countdown,ORG,-0.029411764705882356,0.30294117647058827,en,1.7
+Amazon Services,Amazon Services,ORG,0.0,0.0,en,1.7
 UNSW,UNSW,ORG,0.0,0.0,en,1.7
+SMU,SMU,ORG,0.27941176470588236,0.40441176470588236,en,1.7
+the Malaysian Meteorological Department,the Malaysian Meteorological Department,ORG,0.10294117647058823,0.27941176470588236,en,1.7
+Hopeless Records,Hopeless Records,ORG,0.0,0.0,en,1.7
 CalMatters,CalMatters,ORG,0.4411764705882353,0.4411764705882353,en,1.7
 Level 2,Level 2,ORG,0.10294117647058823,0.27941176470588236,en,1.7
 Deals LLC,Deals LLC,ORG,0.0,0.0,en,1.7
 Participant Media,Participant Media,ORG,0.4411764705882353,0.29411764705882354,en,1.7
 Feppo,Feppo,ORG,-0.03588935574229692,0.4411764705882353,en,1.7
-the Washington Post,the Washington Post,ORG,0.008753501400560222,0.19397759103641457,en,1.7
+Noida,Noida,ORG,0.11764705882352942,0.3823529411764706,en,1.7
 Lucha Libre AAA Worldwide,Lucha Libre AAA Worldwide,ORG,0.04779411764705883,0.08823529411764706,en,1.7
 "Pexels/Reddit
 ","Pexels/Reddit
 ",ORG,0.34313725490196073,0.24019607843137258,en,1.7
 Labour Department Offers Courses and Public Talks on Heat Stroke Prevention and Occupational Health,Labour Department Offers Courses and Public Talks on Heat Stroke Prevention and Occupational Health,ORG,0.0411764705882353,0.03257918552036199,en,1.7
 Disposable,Disposable,ORG,-0.14285714285714282,0.3277310924369748,en,1.7
-ec,ec,ORG,0.18529411764705883,0.5882352941176471,en,1.7
 Sweat,Sweat,ORG,-0.4411764705882353,0.4411764705882353,en,1.7
+the Washington Post,the Washington Post,ORG,0.008753501400560222,0.19397759103641457,en,1.7
 Defense/War,Defense/War,ORG,0.04175579322638146,0.18382352941176472,en,1.7
-Noida,Noida,ORG,0.11764705882352942,0.3823529411764706,en,1.7
+Climate Change Canada,Climate Change Canada,ORG,-0.11764705882352942,0.08823529411764706,en,1.7
 Climate Solutions,Climate Solutions,ORG,0.049019607843137254,0.26143790849673204,en,1.7
 "Individual Packaging, Heat Prevention","Individual Packaging, Heat Prevention",ORG,-0.14285714285714282,0.3277310924369748,en,1.7
 WHYY,WHYY,ORG,0.16666666666666666,0.23202614379084963,en,1.7
-Climate Change Canada,Climate Change Canada,ORG,-0.11764705882352942,0.08823529411764706,en,1.7
+ec,ec,ORG,0.18529411764705883,0.5882352941176471,en,1.7
 ZDNET,ZDNET,ORG,0.4166666666666665,0.9583333333333329,en,1.6000000000000005
 ºC,ºC,ORG,-0.05208333333333333,0.0,en,1.6
 McDonald,McDonald,ORG,0.41382575757575757,0.13636363636363635,en,1.6
@@ -339,33 +339,33 @@ fe,fe,ORG,0.4642857142857142,0.6785714285714285,en,1.4000000000000001
 Trinity College Dublin,Trinity College Dublin,ORG,-0.17857142857142855,0.40178571428571425,en,1.4000000000000001
 Lakers,Lakers,ORG,0.25000000000000006,0.6428571428571429,en,1.4
 "Bacon Plumbing, Heating,","Bacon Plumbing, Heating,",ORG,0.25,0.14285714285714288,en,1.4
-Knicks,Knicks,ORG,1.142857142857143,0.5714285714285715,en,1.4
-UI Suite Monthly,UI Suite Monthly,ORG,0.27033730158730157,0.4216269841269842,en,1.4
-USMNT,USMNT,ORG,0.0,0.20833333333333331,en,1.4
 HGPI,HGPI,ORG,0.0,0.1360544217687075,en,1.4
+USMNT,USMNT,ORG,0.0,0.20833333333333331,en,1.4
+UI Suite Monthly,UI Suite Monthly,ORG,0.27033730158730157,0.4216269841269842,en,1.4
+Knicks,Knicks,ORG,1.142857142857143,0.5714285714285715,en,1.4
 Jalen Brunson,Jalen Brunson,ORG,0.9642857142857144,0.5714285714285715,en,1.4
 COP30,COP30,ORG,-0.25641025641025633,0.3846153846153845,en,1.3000000000000003
 AEW Dynamite,AEW Dynamite,ORG,-1.9230769230769227,1.7902930402930401,en,1.3000000000000003
 NCAA,NCAA,ORG,-0.10256410256410255,0.24999999999999994,en,1.3000000000000003
 Air Jordan,Air Jordan,ORG,0.0,0.0,en,1.3
+the Premier League,the Premier League,ORG,0.36752136752136755,0.15384615384615385,en,1.3
 the Red Devils,the Red Devils,ORG,0.36752136752136755,0.15384615384615385,en,1.3
+Green Bay Packers,Green Bay Packers,ORG,0.07948717948717948,0.3923076923076922,en,1.3
 Le Parisien,Le Parisien,ORG,-0.1923076923076923,0.0,en,1.3
 Molineux,Molineux,ORG,0.11965811965811968,0.09401709401709402,en,1.3
-Green Bay Packers,Green Bay Packers,ORG,0.07948717948717948,0.3923076923076922,en,1.3
-NAIS,NAIS,ORG,-0.2564102564102564,0.1923076923076923,en,1.3
 Savannah Bananas,Savannah Bananas,ORG,-0.09615384615384615,0.5288461538461539,en,1.3
 Nike Inc.,Nike Inc.,ORG,0.4487179487179486,0.32051282051282054,en,1.3
 Chem,Chem,ORG,0.0,0.0,en,1.3
 The X-Chair X-Tech,The X-Chair X-Tech,ORG,0.7820512820512819,0.46153846153846156,en,1.3
-the Premier League,the Premier League,ORG,0.36752136752136755,0.15384615384615385,en,1.3
+NAIS,NAIS,ORG,-0.2564102564102564,0.1923076923076923,en,1.3
 U.S. Immigration and Customs Enforcement,U.S. Immigration and Customs Enforcement,ORG,0.0,0.0,en,1.3
-Burnham,Burnham,ORG,0.0,0.0,en,1.3
 the Houston Health Department,the Houston Health Department,ORG,0.16025641025641024,0.15384615384615383,en,1.3
+Nasa,Nasa,ORG,0.4615384615384615,0.6923076923076923,en,1.3
 Wigan,Wigan,ORG,0.10256410256410256,0.32051282051282054,en,1.3
 New Music,New Music,ORG,0.331002331002331,0.2902097902097902,en,1.3
 HHD,HHD,ORG,0.16025641025641024,0.15384615384615383,en,1.3
 Phys,Phys,ORG,0.0,0.0,en,1.3
-Nasa,Nasa,ORG,0.4615384615384615,0.6923076923076923,en,1.3
+Burnham,Burnham,ORG,0.0,0.0,en,1.3
 Brexit,Brexit,ORG,0.0,0.0,en,1.3
 KKR,KKR,ORG,-0.04615384615384616,0.28846153846153844,en,1.3
 Drew,Drew,ORG,0.0,0.0,en,1.3
@@ -541,8 +541,7 @@ Cuisine Lebanon,Cuisine Lebanon,ORG,0.012121212121212135,0.36363636363636365,en,
 Kiki’s Delivery Service,Kiki’s Delivery Service,ORG,0.37445887445887444,0.0,en,1.1
 ASLA,ASLA,ORG,0.0,0.0,en,1.1
 Skyline Roofing and Contracting,Skyline Roofing and Contracting,ORG,0.0,0.0,en,1.1
-The St. Regis Venice,The St. Regis Venice,ORG,0.2929292929292929,0.43939393939393934,en,1.1
-the Paul John Visitor Centre,the Paul John Visitor Centre,ORG,0.47727272727272724,0.5606060606060606,en,1.1
+wagamama Arlington,wagamama Arlington,ORG,0.7272727272727273,0.5757575757575757,en,1.1
 Mitsubishi Electric,Mitsubishi Electric,ORG,-0.030303030303030293,0.6666666666666666,en,1.1
 Emoco Analytics Service,Emoco Analytics Service,ORG,0.060606060606060615,0.36363636363636365,en,1.1
 The Bad News Bears,The Bad News Bears,ORG,-0.6590909090909088,0.6035353535353535,en,1.1
@@ -551,8 +550,8 @@ Corning,Corning,ORG,0.7272727272727273,0.7272727272727273,en,1.1
 UPS,UPS,ORG,-0.09090909090909091,0.045454545454545456,en,1.1
 Launceston General Hospital,Launceston General Hospital,ORG,-0.24675324675324672,0.6872294372294372,en,1.1
 Vrije Universiteit Brussel,Vrije Universiteit Brussel,ORG,0.2479338842975206,0.4132231404958677,en,1.1
-wagamama Arlington,wagamama Arlington,ORG,0.7272727272727273,0.5757575757575757,en,1.1
 Click Frenzy,Click Frenzy,ORG,0.3151252787616423,0.6125541125541124,en,1.1
+Aldi,Aldi,ORG,0.5256198347107437,0.2545454545454545,en,1.1
 Dragon Red,Dragon Red,ORG,-0.14876033057851237,0.4793388429752065,en,1.1
 Texas Sidecar Company,Texas Sidecar Company,ORG,-0.14876033057851237,0.4793388429752065,en,1.1
 Indian Cinema,Indian Cinema,ORG,0.0,0.0,en,1.1
@@ -561,7 +560,7 @@ Medium Blue,Medium Blue,ORG,0.0,0.09090909090909091,en,1.1
 Jollywood Nights,Jollywood Nights,ORG,0.40909090909090906,0.0,en,1.1
 BaT,BaT,ORG,-0.07575757575757575,0.1082251082251082,en,1.1
 RD,RD,ORG,0.275974025974026,0.0,en,1.1
-Aldi,Aldi,ORG,0.5256198347107437,0.2545454545454545,en,1.1
+the Paul John Visitor Centre,the Paul John Visitor Centre,ORG,0.47727272727272724,0.5606060606060606,en,1.1
 Desert Pulse,Desert Pulse,ORG,0.3068181818181818,0.7954545454545454,en,1.1
 Londolozi Game Reserve,Londolozi Game Reserve,ORG,-0.3939393939393939,0.36363636363636365,en,1.1
 Future Proof,Future Proof,ORG,0.0,0.056818181818181816,en,1.1
@@ -572,34 +571,35 @@ Lincoln University,Lincoln University,ORG,-0.5454545454545454,0.3636363636363636
 Track Your Life,Track Your Life,ORG,0.3333333333333333,0.303030303030303,en,1.1
 Taliban,Taliban,ORG,0.034632034632034625,0.4329004329004329,en,1.1
 Casino Outfits & Dress Code,Casino Outfits & Dress Code,ORG,-0.028409090909090932,0.481060606060606,en,1.1
-Shelter,Shelter,ORG,0.31385281385281383,0.4924242424242424,en,1.1
 Duct Pros Solutions Cleaning,Duct Pros Solutions Cleaning,ORG,0.0,0.0,en,1.1
-the United Nations World Meteorological Organization (WMO,the United Nations World Meteorological Organization (WMO,ORG,0.5,0.0,en,1.0
-MrBeast,MrBeast,ORG,0.30833333333333335,0.0,en,1.0
+The St. Regis Venice,The St. Regis Venice,ORG,0.2929292929292929,0.43939393939393934,en,1.1
+Shelter,Shelter,ORG,0.31385281385281383,0.4924242424242424,en,1.1
 Contra Costa,Contra Costa,ORG,0.0,0.0,en,1.0
 Disturbed Individual',Disturbed Individual',ORG,0.16666666666666666,0.0,en,1.0
 Scotland v Curacao,Scotland v Curacao,ORG,0.17045454545454544,0.0,en,1.0
 Dry,Dry,ORG,-0.08333333333333331,0.0,en,1.0
 Caring Arkansas,Caring Arkansas,ORG,0.5,0.0,en,1.0
+Anglotopia Podcast,Anglotopia Podcast,ORG,0.0,0.0,en,1.0
 the San Antonio Spurs,the San Antonio Spurs,ORG,0.13636363636363635,0.0,en,1.0
 Mens National Team,Mens National Team,ORG,0.0,0.0,en,1.0
-Anglotopia Podcast,Anglotopia Podcast,ORG,0.0,0.0,en,1.0
-Jackery Urges Families to Prepare for,Jackery Urges Families to Prepare for,ORG,0.0,0.0,en,1.0
-DownSummer,DownSummer,ORG,0.0,0.0,en,1.0
+MrBeast,MrBeast,ORG,0.30833333333333335,0.0,en,1.0
+the United Nations World Meteorological Organization (WMO,the United Nations World Meteorological Organization (WMO,ORG,0.5,0.0,en,1.0
+The World Meteorological Organization,The World Meteorological Organization,ORG,-0.125,0.0,en,1.0
 Marteau & Co.'s,Marteau & Co.'s,ORG,0.375,0.0,en,1.0
 IIis,IIis,ORG,0.08333333333333333,0.0,en,1.0
 Alphabet,Alphabet,ORG,0.0,0.0,en,1.0
-McDonald's,McDonald's,ORG,0.21212121212121213,0.0,en,1.0
+DownSummer,DownSummer,ORG,0.0,0.0,en,1.0
 Gospel Stats Weekly Brand Report,Gospel Stats Weekly Brand Report,ORG,0.0,0.0,en,1.0
-The World Meteorological Organization,The World Meteorological Organization,ORG,-0.125,0.0,en,1.0
+McDonald's,McDonald's,ORG,0.21212121212121213,0.0,en,1.0
 LEGO,LEGO,ORG,0.06666666666666667,0.0,en,1.0
-Truth Social,Truth Social,ORG,-0.09166666666666667,0.0,en,1.0
+Jackery Urges Families to Prepare for,Jackery Urges Families to Prepare for,ORG,0.0,0.0,en,1.0
+Capital,Capital,ORG,0.0,0.0,en,1.0
 Burger King,Burger King,ORG,0.55,0.0,en,1.0
 Spurs,Spurs,ORG,0.8,0.0,en,1.0
 Dismantle Ocean Monitoring System,Dismantle Ocean Monitoring System,ORG,0.0,0.0,en,1.0
+mattel,mattel,ORG,0.15404040404040406,0.0,en,1.0
 The Greyhound Bar & Grill,The Greyhound Bar & Grill,ORG,0.05,0.0,en,1.0
 DC Comics,DC Comics,ORG,0.15404040404040406,0.0,en,1.0
-Capital,Capital,ORG,0.0,0.0,en,1.0
 Disney CONFIRMS Snacks,Disney CONFIRMS Snacks,ORG,0.0,0.0,en,1.0
 the Bank of America Stadium,the Bank of America Stadium,ORG,0.4666666666666666,0.0,en,1.0
 Bureau,Bureau,ORG,0.0,0.0,en,1.0
@@ -608,7 +608,7 @@ Phoenix Confirms,Phoenix Confirms,ORG,0.0625,0.0,en,1.0
 the National Science Foundation's,the National Science Foundation's,ORG,0.2,0.0,en,1.0
 Disney Food Blog,Disney Food Blog,ORG,0.4,0.0,en,1.0
 Fox News,Fox News,ORG,0.5,0.0,en,1.0
-mattel,mattel,ORG,0.15404040404040406,0.0,en,1.0
+Truth Social,Truth Social,ORG,-0.09166666666666667,0.0,en,1.0
 Trump Administration,Trump Administration,ORG,0.0,0.0,en,1.0
 "Royal Events, Exhibitions","Royal Events, Exhibitions",ORG,0.0,0.0,en,1.0
 EarthEnviron,EarthEnviron,ORG,0.0,0.0,en,1.0
@@ -1221,8 +1221,8 @@ seniorParis,seniorParis,ORG,-0.7,0.0,en,1.0
 Heatwave Air Conditioning and Heating,Heatwave Air Conditioning and Heating,ORG,0.0,0.0,en,1.0
 HelloNation Article,HelloNation Article,ORG,0.0,0.0,en,1.0
 Eur,Eur,ORG,0.0,0.0,en,1.0
-Carney,Carney,ORG,0.0,0.0,en,1.0
 comm,comm,ORG,0.0,0.0,en,1.0
+Carney,Carney,ORG,0.0,0.0,en,1.0
 the Copernicus Marine Service,the Copernicus Marine Service,ORG,-0.027777777777777776,0.0,en,1.0
 Copernicus Climate Change Service,Copernicus Climate Change Service,ORG,-0.027777777777777776,0.0,en,1.0
 Western Europe Braces for Repeated Heat Waves Through July,Western Europe Braces for Repeated Heat Waves Through July,ORG,0.0,0.0,en,1.0
@@ -1233,7 +1233,7 @@ IPO,IPO,ORG,0.25,0.0,en,1.0
 "University of the Witwatersrand
 ","University of the Witwatersrand
 ",ORG,0.29545454545454547,0.0,en,1.0
-N=10,N=10,ORG,0.0,0.0,en,1.0
+Universal,Universal,ORG,0.0,0.0,en,1.0
 "Pexels/Reddit
 Leaders","Pexels/Reddit
 Leaders",ORG,-0.6,0.0,en,1.0
@@ -1246,18 +1246,18 @@ the Paris Agreement,the Paris Agreement,ORG,0.25,0.0,en,1.0
 the Global Ethical Stocktake,the Global Ethical Stocktake,ORG,0.047272727272727265,0.0,en,1.0
 Review Bias,Review Bias,ORG,0.0,0.0,en,1.0
 University of the Witwatersrand,University of the Witwatersrand,ORG,0.29545454545454547,0.0,en,1.0
-C45,C45,ORG,0.3,0.0,en,1.0
+Sato H,Sato H,ORG,0.0,0.0,en,1.0
 Global Civilisation Initiative,Global Civilisation Initiative,ORG,0.0,0.0,en,1.0
 Asean,Asean,ORG,0.0,0.0,en,1.0
 CE,CE,ORG,0.0,0.0,en,1.0
 IBARAKI,IBARAKI,ORG,-0.0375,0.0,en,1.0
 Quantum Flowers & Foods,Quantum Flowers & Foods,ORG,-0.0375,0.0,en,1.0
+C45,C45,ORG,0.3,0.0,en,1.0
 Stanford University,Stanford University,ORG,0.0,0.0,en,1.0
 the Institutional Animal Care and Use Committees,the Institutional Animal Care and Use Committees,ORG,0.0,0.0,en,1.0
+PLoS One,PLoS One,ORG,0.0,0.0,en,1.0
 Trends Plant Sci,Trends Plant Sci,ORG,0.0,0.0,en,1.0
-Yamaguchi-Shinozaki K. Transcriptional,Yamaguchi-Shinozaki K. Transcriptional,ORG,0.0,0.0,en,1.0
-Sato H,Sato H,ORG,0.0,0.0,en,1.0
-Universal,Universal,ORG,0.0,0.0,en,1.0
+N=10,N=10,ORG,0.0,0.0,en,1.0
 Cavs,Cavs,ORG,0.4,0.0,en,1.0
 NHS Research Ethics Committee,NHS Research Ethics Committee,ORG,0.05,0.0,en,1.0
 Butterfield Bermuda Championship,Butterfield Bermuda Championship,ORG,0.0,0.0,en,1.0
@@ -1284,7 +1284,7 @@ Anti-Green Agenda Could Lead,Anti-Green Agenda Could Lead,ORG,0.5,0.0,en,1.0
 IEA,IEA,ORG,-0.16666666666666666,0.0,en,1.0
 Angerer/,Angerer/,ORG,0.0,0.0,en,1.0
 the World Wide Technology Championship,the World Wide Technology Championship,ORG,-0.1,0.0,en,1.0
-PLoS One,PLoS One,ORG,0.0,0.0,en,1.0
+Yamaguchi-Shinozaki K. Transcriptional,Yamaguchi-Shinozaki K. Transcriptional,ORG,0.0,0.0,en,1.0
 the UN Framework Convent,the UN Framework Convent,ORG,0.0,0.0,en,1.0
 Qore Performance Launches,Qore Performance Launches,ORG,0.0,0.0,en,1.0
 Burnt Toast Theory,Burnt Toast Theory,ORG,-0.075,0.0,en,1.0
@@ -1477,10 +1477,10 @@ AEW WrestleDream Live,AEW WrestleDream Live,ORG,0.13636363636363635,0.0,en,1.0
 Mercedes Money Breaks Ultimo Dragon Record,Mercedes Money Breaks Ultimo Dragon Record,ORG,0.13636363636363635,0.0,en,1.0
 mercedes,mercedes,ORG,-0.04999999999999999,0.0,en,1.0
 AEW WrestleDream Live:,AEW WrestleDream Live:,ORG,0.4681818181818182,0.0,en,1.0
-Irrigation Techniques Share,Irrigation Techniques Share,ORG,-0.15454545454545454,0.0,en,1.0
 "Getty
 ","Getty
 ",ORG,0.0,0.0,en,1.0
+Irrigation Techniques Share,Irrigation Techniques Share,ORG,-0.15454545454545454,0.0,en,1.0
 New Scientist,New Scientist,ORG,0.24318181818181817,0.0,en,1.0
 BAY OF RANOBE,BAY OF RANOBE,ORG,1.0,0.0,en,1.0
 Telebrands Corp.,Telebrands Corp.,ORG,0.0,0.0,en,1.0
@@ -1504,12 +1504,12 @@ the Land of Broken Dreams,the Land of Broken Dreams,ORG,-0.26666666666666666,0.0
 WoodAmazon,WoodAmazon,ORG,0.09545454545454546,0.0,en,1.0
 CRIÚ,CRIÚ,ORG,0.0,0.0,en,1.0
 the University of Tokyo,the University of Tokyo,ORG,0.3333333333333333,0.0,en,1.0
+the Truth Behind Tylenol,the Truth Behind Tylenol,ORG,0.04999999999999999,0.0,en,1.0
 the Medical Experimental Animal Care Commission of Zhejiang University,the Medical Experimental Animal Care Commission of Zhejiang University,ORG,0.06666666666666667,0.0,en,1.0
 the Guide for the Care and Use of Laboratory Animals,the Guide for the Care and Use of Laboratory Animals,ORG,0.06666666666666667,0.0,en,1.0
 translat,translat,ORG,0.06666666666666667,0.0,en,1.0
 β-catenin,β-catenin,ORG,0.06666666666666667,0.0,en,1.0
 U34,U34,ORG,0.0,0.0,en,1.0
-the Truth Behind Tylenol,the Truth Behind Tylenol,ORG,0.04999999999999999,0.0,en,1.0
 AllEars,AllEars,ORG,0.037500000000000006,0.0,en,1.0
 We Crowned the Top Chicken Strips,We Crowned the Top Chicken Strips,ORG,0.037500000000000006,0.0,en,1.0
 the Mises Institute,the Mises Institute,ORG,0.21944444444444441,0.0,en,1.0
@@ -1541,12 +1541,12 @@ Trumps,Trumps,ORG,0.14545454545454545,0.0,en,1.0
 Zooms,Zooms,ORG,0.0,0.0,en,1.0
 I.I,I.I,ORG,-0.1875,0.0,en,1.0
 Evergreen,Evergreen,ORG,0.1,0.0,en,1.0
-pRSFDuet_His,pRSFDuet_His,ORG,0.0,0.0,en,1.0
-K11/K48,K11/K48,ORG,0.0,0.0,en,1.0
-K11/,K11/,ORG,0.0,0.0,en,1.0
 Innovative Technology,Innovative Technology,ORG,0.5,0.0,en,1.0
 PURESOLV,PURESOLV,ORG,0.5,0.0,en,1.0
 Fisher,Fisher,ORG,0.4,0.0,en,1.0
+pRSFDuet_His,pRSFDuet_His,ORG,0.0,0.0,en,1.0
+K11/K48,K11/K48,ORG,0.0,0.0,en,1.0
+K11/,K11/,ORG,0.0,0.0,en,1.0
 Matthews ER,Matthews ER,ORG,0.0,0.0,en,1.0
 The Bambu P2S,The Bambu P2S,ORG,0.375,0.0,en,1.0
 The Bambu Lab P2S,The Bambu Lab P2S,ORG,0.25,0.0,en,1.0
@@ -1578,7 +1578,7 @@ BP,BP,ORG,0.16,0.0,en,1.0
 the Museum of Jesus’,the Museum of Jesus’,ORG,0.0,0.0,en,1.0
 Museum of Jesus,Museum of Jesus,ORG,0.0,0.0,en,1.0
 the countrys weather bureau,the countrys weather bureau,ORG,0.03333333333333333,0.0,en,1.0
-FUS,FUS,ORG,0.0,0.0,en,1.0
+NGM,NGM,ORG,-0.16666666666666666,0.0,en,1.0
 Farmer,Farmer,ORG,0.24333333333333335,0.0,en,1.0
 Newstalk,Newstalk,ORG,0.24333333333333335,0.0,en,1.0
 Bangko,Bangko,ORG,0.0,0.0,en,1.0
@@ -1587,12 +1587,12 @@ TMZ,TMZ,ORG,-0.125,0.0,en,1.0
 the Elphaba & Glinda,the Elphaba & Glinda,ORG,0.0,0.0,en,1.0
 Craftwell Cocktails,Craftwell Cocktails,ORG,0.5,0.0,en,1.0
 Craftwell Cocktail,Craftwell Cocktail,ORG,0.0,0.0,en,1.0
+UA,UA,ORG,0.0,0.0,en,1.0
+ulipristal,ulipristal,ORG,0.0,0.0,en,1.0
 "Xu, H. Multilayer","Xu, H. Multilayer",ORG,0.0,0.0,en,1.0
 DMEM,DMEM,ORG,0.4,0.0,en,1.0
 Neuropat,Neuropat,ORG,0.0,0.0,en,1.0
 LDPE,LDPE,ORG,0.255,0.0,en,1.0
-UA,UA,ORG,0.0,0.0,en,1.0
-ulipristal,ulipristal,ORG,0.0,0.0,en,1.0
 ITO,ITO,ORG,0.0,0.0,en,1.0
 Louisvilles Muhammad Ali International Airport,Louisvilles Muhammad Ali International Airport,ORG,-0.1,0.0,en,1.0
 United Parcel Service,United Parcel Service,ORG,-0.1,0.0,en,1.0
@@ -1604,7 +1604,7 @@ Family Features),Family Features),ORG,-0.10000000000000003,0.0,en,1.0
 Theater,Theater,ORG,-0.3499999999999999,0.0,en,1.0
 Getting Dehydrated,Getting Dehydrated,ORG,0.0,0.0,en,1.0
 Kidney Kitchen,Kidney Kitchen,ORG,0.1,0.0,en,1.0
-NGM,NGM,ORG,-0.16666666666666666,0.0,en,1.0
+FUS,FUS,ORG,0.0,0.0,en,1.0
 LUNR,LUNR,ORG,0.13636363636363635,0.0,en,1.0
 "Intuitive Machines,","Intuitive Machines,",ORG,0.13636363636363635,0.0,en,1.0
 Mercedes-Benz 450SEL 6.9,Mercedes-Benz 450SEL 6.9,ORG,0.17045454545454544,0.0,en,1.0
@@ -1690,8 +1690,8 @@ Powder,Powder,ORG,0.0,0.0,en,1.0
 Utilities Study How to Protect Grids From Rising Physical Threats,Utilities Study How to Protect Grids From Rising Physical Threats,ORG,0.0,0.0,en,1.0
 Beryllia,Beryllia,ORG,0.0,0.0,en,1.0
 MLB Cactus League,MLB Cactus League,ORG,0.0,0.0,en,1.0
-Cities,Cities,ORG,0.0,0.0,en,1.0
 Records Fall,Records Fall,ORG,0.0,0.0,en,1.0
+the National Weather Service (NWS,the National Weather Service (NWS,ORG,0.0,0.0,en,1.0
 Heat WaveThe New York Times,Heat WaveThe New York Times,ORG,0.010606060606060608,0.0,en,1.0
 the USAP News California,the USAP News California,ORG,0.010606060606060608,0.0,en,1.0
 Nature559,Nature559,ORG,0.0,0.0,en,1.0
@@ -1715,8 +1715,8 @@ EHS,EHS,ORG,0.1875,0.0,en,1.0
 Official Climate Station,Official Climate Station,ORG,0.18989898989898987,0.0,en,1.0
 Batman,Batman,ORG,-0.20535714285714285,0.0,en,1.0
 Heat Interface,Heat Interface,ORG,0.0,0.0,en,1.0
+Antarctic,Antarctic,ORG,-0.25,0.0,en,1.0
 the North American Ice Sheet,the North American Ice Sheet,ORG,-0.08333333333333333,0.0,en,1.0
-"Sun, M. &amp","Sun, M. &amp",ORG,0.0,0.0,en,1.0
 limitPhys.org Researchers,limitPhys.org Researchers,ORG,-0.08428571428571427,0.0,en,1.0
 Harvard T.H.,Harvard T.H.,ORG,0.0,0.0,en,1.0
 Harvard Chan School,Harvard Chan School,ORG,0.24545454545454545,0.0,en,1.0
@@ -1737,10 +1737,10 @@ the Harris Poll,the Harris Poll,ORG,0.10727272727272727,0.0,en,1.0
 Harvard,Harvard,ORG,0.10727272727272727,0.0,en,1.0
 the Center for American Political Studies,the Center for American Political Studies,ORG,0.10727272727272727,0.0,en,1.0
 Cut For Time,Cut For Time,ORG,0.36818181818181817,0.0,en,1.0
-Antarctic,Antarctic,ORG,-0.25,0.0,en,1.0
 Fox-Kemper,Fox-Kemper,ORG,0.0,0.0,en,1.0
 Cambridge University Press,Cambridge University Press,ORG,0.0,0.0,en,1.0
 "Popper, S. W. &amp","Popper, S. W. &amp",ORG,0.0,0.0,en,1.0
+Bankes,Bankes,ORG,0.0,0.0,en,1.0
 life‑limiting,life‑limiting,ORG,0.037337662337662336,0.0,en,1.0
 Wolff,Wolff,ORG,0.05444444444444444,0.0,en,1.0
 Vanos,Vanos,ORG,0.05444444444444444,0.0,en,1.0
@@ -1761,8 +1761,8 @@ Disney California Adventure Food & Wine Festival,Disney California Adventure Foo
 Adaptive Light Brew Cream,Adaptive Light Brew Cream,ORG,0.2681818181818182,0.0,en,1.0
 Orveda,Orveda,ORG,0.2681818181818182,0.0,en,1.0
 Sauna,Sauna,ORG,0.6,0.0,en,1.0
-Bankes,Bankes,ORG,0.0,0.0,en,1.0
-the National Weather Service (NWS,the National Weather Service (NWS,ORG,0.0,0.0,en,1.0
+"Sun, M. &amp","Sun, M. &amp",ORG,0.0,0.0,en,1.0
+Cities,Cities,ORG,0.0,0.0,en,1.0
 Gold State,Gold State,ORG,-0.3875,0.0,en,1.0
 SoCal Heat-Wave Prompts Health Warning Of High Bacteria Levels,SoCal Heat-Wave Prompts Health Warning Of High Bacteria Levels,ORG,0.16,0.0,en,1.0
 El Niño',El Niño',ORG,0.010416666666666657,0.0,en,1.0
